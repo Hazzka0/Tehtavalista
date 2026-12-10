@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehtävälista</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Tehtävälista</h1>
+    
+    <form id="task-form" class="input-group">
+      <input 
+        type="text" 
+        id="task-input" 
+        placeholder="Kirjoita uusi tehtävä..." 
+        required
+        autocomplete="off"
+      >
+      <button type="submit">Lisää</button>
+    </form>
+
+    <p id="task-counter" class="counter"></p>
+
+    <ul id="task-list"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
